@@ -110,5 +110,13 @@
   "model": "eleven_v4",
   "generation_id": "091e9fvCPg6jjVMSXGbs",
   "added": "2026-10-26T13:32:00"
+ },
+ "5ab6dc4daa9cefbd427662c56ad879f8e9f6356a": {
+  "file": "audio/day45/_source/2979fdcb5977.mp3",
+  "sha": "2979fdcb5977f1881288c281109cd720a5487693",
+  "voice": "v3p1kjzUvro6S76qmYmH",
+  "model": "eleven_v4",
+  "generation_id": "JgCYIRZBtEOI4VfQONXg",
+  "added": "2026-12-05T07:17:48"
  }
 }

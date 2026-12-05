@@ -1,0 +1,376 @@
+{
+ "day": 45,
+ "date": "2026-12-06",
+ "book": "Deep Work",
+ "lesson": "Embrace boredom",
+ "voice": 6,
+ "speed": 1.05,
+ "audio_dir": "audio/day45",
+ "gap": 0.3,
+ "short": {
+  "style": "stage",
+  "label": "FOCUS · HABITS",
+  "cover": {
+   "html": "Bored for <r>ten seconds</r>? You grab your phone.",
+   "pose": "shock",
+   "textSize": 100
+  },
+  "lines": [
+   {
+    "id": "hook",
+    "text": "Bored for ten seconds? You grab your phone."
+   },
+   {
+    "id": "why",
+    "text": "And every grab teaches your brain to run from boredom."
+   },
+   {
+    "id": "book",
+    "text": "In Deep Work, Cal Newport says: embrace it."
+   },
+   {
+    "id": "idea",
+    "text": "Plan when you go online. Outside those blocks, stay off."
+   },
+   {
+    "id": "do",
+    "text": "Waiting in line? Just wait."
+   },
+   {
+    "id": "loop",
+    "text": "Because the next time you're..."
+   }
+  ],
+  "scenes": [
+   {
+    "line": "hook",
+    "top": 260,
+    "lobe": {
+     "pose": "shock",
+     "pos": "br",
+     "size": 480
+    },
+    "els": [
+     {
+      "type": "pill",
+      "text": "FOCUS · HABITS",
+      "color": "muted",
+      "at": "+0.05"
+     },
+     {
+      "type": "headline",
+      "size": 100,
+      "html": "Bored for <r>ten seconds</r>? You grab your phone.",
+      "at": "+0.05"
+     }
+    ]
+   },
+   {
+    "line": "why",
+    "top": 230,
+    "lobe": {
+     "pose": "think",
+     "pos": "br",
+     "size": 420
+    },
+    "els": [
+     {
+      "type": "headline",
+      "size": 100,
+      "html": "Every grab<br>is <r>training</r>.",
+      "at": "+0.1"
+     },
+     {
+      "type": "stamp",
+      "text": "RUN FROM BOREDOM",
+      "color": "red",
+      "size": 60,
+      "at": "run"
+     }
+    ]
+   },
+   {
+    "line": "book",
+    "lobe": {
+     "pose": "explain",
+     "pos": "br",
+     "size": 420
+    },
+    "els": [
+     {
+      "type": "pill",
+      "text": "DEEP WORK · CAL NEWPORT",
+      "color": "gold",
+      "at": "+0.05"
+     },
+     {
+      "type": "headline",
+      "size": 110,
+      "html": "\"<g>Embrace</g><br>boredom.\"",
+      "at": "embrace"
+     }
+    ],
+    "top": 260
+   },
+   {
+    "line": "idea",
+    "lobe": {
+     "pose": "idea",
+     "pos": "br",
+     "size": 400
+    },
+    "els": [
+     {
+      "type": "pill",
+      "text": "SCHEDULE THE INTERNET",
+      "color": "green",
+      "at": "+0.05"
+     },
+     {
+      "type": "list",
+      "rows": [
+       {
+        "l": "🌐 Planned block: online",
+        "color": "gold",
+        "at": "online"
+       },
+       {
+        "l": "📵 Outside it: offline",
+        "color": "green",
+        "at": "Outside"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "line": "do",
+    "lobe": {
+     "pose": "approve",
+     "pos": "br",
+     "size": 420
+    },
+    "els": [
+     {
+      "type": "headline",
+      "size": 100,
+      "html": "Waiting in line?<br><g>Just wait.</g>",
+      "at": "+0.05"
+     },
+     {
+      "type": "sub",
+      "html": "Example moment. Try it once today.",
+      "center": true,
+      "at": "Just"
+     }
+    ]
+   },
+   {
+    "line": "loop",
+    "top": 260,
+    "lobe": {
+     "pose": "shock",
+     "pos": "br",
+     "size": 480
+    },
+    "els": [
+     {
+      "type": "pill",
+      "text": "FOCUS · HABITS",
+      "color": "muted",
+      "at": "+0.05"
+     },
+     {
+      "type": "headline",
+      "size": 100,
+      "html": "Bored for <r>ten seconds</r>? You grab your phone.",
+      "at": "+0.05"
+     }
+    ]
+   }
+  ]
+ },
+ "carousel": {
+  "label": "FOCUS · DEEP WORK",
+  "slides": [
+   {
+    "top": 200,
+    "lobe": {
+     "pose": "shock",
+     "pos": "br",
+     "size": 520
+    },
+    "els": [
+     {
+      "type": "headline",
+      "size": 100,
+      "html": "Bored for <r>ten seconds</r>? You grab your phone."
+     },
+     {
+      "type": "sub",
+      "html": "Deep Work has a rule for this. Swipe →"
+     }
+    ]
+   },
+   {
+    "lobe": {
+     "pose": "think",
+     "pos": "br",
+     "size": 380
+    },
+    "els": [
+     {
+      "type": "headline",
+      "size": 88,
+      "html": "The tiny habit<br><r>costing you focus</r>:"
+     },
+     {
+      "type": "list",
+      "rows": [
+       {
+        "l": "⏳ Waiting in line",
+        "r": "scroll",
+        "color": "red"
+       },
+       {
+        "l": "🛗 In the elevator",
+        "r": "scroll",
+        "color": "red"
+       }
+      ]
+     },
+     {
+      "type": "sub",
+      "html": "Here's why it matters →"
+     }
+    ]
+   },
+   {
+    "lobe": {
+     "pose": "explain",
+     "pos": "br",
+     "size": 380
+    },
+    "els": [
+     {
+      "type": "pill",
+      "text": "IDEA FROM THE BOOK",
+      "color": "gold"
+     },
+     {
+      "type": "headline",
+      "size": 88,
+      "html": "<g>Embrace</g><br>boredom."
+     },
+     {
+      "type": "sub",
+      "html": "Cal Newport's point: if every dull moment gets a quick distraction, focusing gets harder. →"
+     }
+    ]
+   },
+   {
+    "lobe": {
+     "pose": "idea",
+     "pos": "br",
+     "size": 220
+    },
+    "els": [
+     {
+      "type": "pill",
+      "text": "SCHEDULE THE INTERNET",
+      "color": "gold"
+     },
+     {
+      "type": "flow",
+      "rows": [
+       {
+        "tag": "PLAN",
+        "text": "Pick your next online block",
+        "color": "gold"
+       },
+       {
+        "tag": "WAIT",
+        "text": "Stay offline until it starts",
+        "color": "green"
+       },
+       {
+        "tag": "REPEAT",
+        "text": "At work and at home",
+        "color": "green"
+       }
+      ]
+     },
+     {
+      "type": "sub",
+      "html": "So what do you do today? →"
+     }
+    ]
+   },
+   {
+    "lobe": {
+     "pose": "approve",
+     "pos": "br",
+     "size": 380
+    },
+    "els": [
+     {
+      "type": "pill",
+      "text": "TRY THIS TODAY",
+      "color": "gold"
+     },
+     {
+      "type": "headline",
+      "size": 84,
+      "html": "Wait in <g>one</g> line<br>with no phone."
+     },
+     {
+      "type": "sub",
+      "html": "Example moment: coffee shop, bus stop, checkout."
+     }
+    ]
+   },
+   {
+    "top": 180,
+    "lobe": {
+     "pose": "approve",
+     "pos": "br",
+     "size": 480
+    },
+    "els": [
+     {
+      "type": "headline",
+      "size": 92,
+      "html": "Boredom isn't the enemy.<br>It's <g>practice</g>."
+     },
+     {
+      "type": "pill",
+      "text": "🔖 Save this",
+      "color": "dark"
+     },
+     {
+      "type": "pill",
+      "text": "💬 When do you grab it first?",
+      "color": "muted"
+     },
+     {
+      "type": "sub",
+      "html": "A lesson from a book, not professional advice."
+     }
+    ]
+   }
+  ]
+ },
+ "captions": {
+  "youtube_title": "Bored for 10 Seconds? You Grab Your Phone 🧠 #shorts",
+  "short": "Bored for ten seconds? You grab your phone. 🧠\n\nIn Deep Work, Cal Newport's rule is to embrace boredom: plan when you go online and stay off outside those blocks. (A lesson from a book, not professional advice.)\n\n💬 When do you grab your phone first?\n🧠 Follow @lobelessons for one book lesson every day.\n\n#deepwork #calnewport #focus #habits #booklessons #selfgrowth #booksummary #lobelessons",
+  "carousel": "Bored for ten seconds? You grab your phone. 🧠\n\nIn Deep Work, Cal Newport's idea: if every dull moment gets a quick distraction, focusing gets harder. His fix is to schedule your internet time.\n\nSwipe for the idea 👉\n\n💬 Which line will you wait in without your phone?\n🔖 Save this for your next focus session.\n\n#deepwork #calnewport #focus #habits #booklessons #selfgrowth #booksummary #lobelessons",
+  "youtube_tags": [
+   "deep work",
+   "cal newport",
+   "focus",
+   "boredom",
+   "book summary",
+   "book lessons"
+  ]
+ }
+}

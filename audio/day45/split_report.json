@@ -1,0 +1,99 @@
+{
+ "status": "pass",
+ "mode": "auto",
+ "cuts": [
+  3.285,
+  7.86,
+  12.22,
+  17.135,
+  20.02
+ ],
+ "notes": [],
+ "clips": [
+  {
+   "line": "hook",
+   "duration": 2.86,
+   "words_per_sec": 2.8,
+   "heard": "board for ten seconds you grab your phone",
+   "expected": "bored for ten seconds you grab your phone",
+   "match": 0.88,
+   "edges": {
+    "missing_start": 0,
+    "missing_end": 0,
+    "extra_start": 0,
+    "extra_end": 0
+   }
+  },
+  {
+   "line": "why",
+   "duration": 3.68,
+   "words_per_sec": 2.72,
+   "heard": "and every grab teachers your brain to run from boredom",
+   "expected": "and every grab teaches your brain to run from boredom",
+   "match": 0.9,
+   "edges": {
+    "missing_start": 0,
+    "missing_end": 0,
+    "extra_start": 0,
+    "extra_end": 0
+   }
+  },
+  {
+   "line": "book",
+   "duration": 3.52,
+   "words_per_sec": 2.27,
+   "heard": "in deep work cal newport says embrace it",
+   "expected": "in deep work cal newport says embrace it",
+   "match": 1.0,
+   "edges": {
+    "missing_start": 0,
+    "missing_end": 0,
+    "extra_start": 0,
+    "extra_end": 0
+   }
+  },
+  {
+   "line": "idea",
+   "duration": 4.09,
+   "words_per_sec": 2.44,
+   "heard": "plan when you go on line outside those blocks stay off",
+   "expected": "plan when you go online outside those blocks stay off",
+   "match": 0.86,
+   "edges": {
+    "missing_start": 0,
+    "missing_end": 0,
+    "extra_start": 0,
+    "extra_end": 0
+   }
+  },
+  {
+   "line": "do",
+   "duration": 2.06,
+   "words_per_sec": 2.43,
+   "heard": "waiting in line just wait",
+   "expected": "waiting in line just wait",
+   "match": 1.0,
+   "edges": {
+    "missing_start": 0,
+    "missing_end": 0,
+    "extra_start": 0,
+    "extra_end": 0
+   }
+  },
+  {
+   "line": "loop",
+   "duration": 1.62,
+   "words_per_sec": 3.09,
+   "heard": "because the next time your",
+   "expected": "because the next time you're",
+   "match": 0.8,
+   "edges": {
+    "missing_start": 0,
+    "missing_end": 0,
+    "extra_start": 0,
+    "extra_end": 0
+   }
+  }
+ ],
+ "errors": []
+}
