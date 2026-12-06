@@ -1,0 +1,69 @@
+{
+ "status": "pass",
+ "mode": "auto",
+ "cuts": [
+  2.725,
+  5.95,
+  10.135
+ ],
+ "notes": [],
+ "clips": [
+  {
+   "line": "hook",
+   "duration": 2.22,
+   "words_per_sec": 2.25,
+   "heard": "but this app is useful",
+   "expected": "but this app is useful",
+   "match": 1.0,
+   "edges": {
+    "missing_start": 0,
+    "missing_end": 0,
+    "extra_start": 0,
+    "extra_end": 0
+   }
+  },
+  {
+   "line": "ask",
+   "duration": 2.19,
+   "words_per_sec": 2.74,
+   "heard": "so i should install them all",
+   "expected": "so i should install them all",
+   "match": 1.0,
+   "edges": {
+    "missing_start": 0,
+    "missing_end": 0,
+    "extra_start": 0,
+    "extra_end": 0
+   }
+  },
+  {
+   "line": "test",
+   "duration": 3.26,
+   "words_per_sec": 2.15,
+   "heard": "does this app beat it's cost",
+   "expected": "hmm does this app beat its cost",
+   "match": 0.77,
+   "edges": {
+    "missing_start": 1,
+    "missing_end": 0,
+    "extra_start": 0,
+    "extra_end": 0
+   }
+  },
+  {
+   "line": "loop",
+   "duration": 2.21,
+   "words_per_sec": 2.27,
+   "heard": "put this app is useful",
+   "expected": "but this app is useful",
+   "match": 0.8,
+   "edges": {
+    "missing_start": 0,
+    "missing_end": 0,
+    "extra_start": 0,
+    "extra_end": 0
+   }
+  }
+ ],
+ "errors": []
+}

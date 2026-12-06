@@ -1,0 +1,41 @@
+{
+ "source": "audio/day46/_source/24b402384d4c.mp3",
+ "source_sha": "24b402384d4c6c0a3c99cddfd939c638ac941e38",
+ "lines": [
+  "hook",
+  "ask",
+  "test",
+  "loop"
+ ],
+ "mode": "auto",
+ "cuts": [
+  2.725,
+  5.95,
+  10.135
+ ],
+ "auto_cuts": [
+  2.725,
+  5.95,
+  10.135
+ ],
+ "nudge": {},
+ "pauses": [
+  [
+   2.1,
+   3.35
+  ],
+  [
+   5.37,
+   6.53
+  ],
+  [
+   7.18,
+   7.53
+  ],
+  [
+   9.62,
+   10.65
+  ]
+ ],
+ "source_duration": 12.8
+}

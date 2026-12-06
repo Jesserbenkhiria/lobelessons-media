@@ -118,5 +118,21 @@
   "model": "eleven_v4",
   "generation_id": "JgCYIRZBtEOI4VfQONXg",
   "added": "2026-12-05T07:17:48"
+ },
+ "9a7162900d05a8ff215f16fcc2d8877ff0a3b194": {
+  "file": "audio/day46/_source/562e7a1c869f.mp3",
+  "sha": "562e7a1c869fd0ca64d284c5e23b0cbcb7e666f9",
+  "voice": "v3p1kjzUvro6S76qmYmH",
+  "model": "eleven_v4",
+  "generation_id": "s7bhxf2GpCEYxdxLZe8W",
+  "added": "2026-12-06T07:15:24"
+ },
+ "06b9ed2efd381eedd9a8767b439d7601d66c7a29": {
+  "file": "audio/day46/_source/24b402384d4c.mp3",
+  "sha": "24b402384d4c6c0a3c99cddfd939c638ac941e38",
+  "voice": "1kvnzrSTos1KbmLKMLCC",
+  "model": "eleven_v4",
+  "generation_id": "eMsnXT6uXNjyMjKZ1lpM",
+  "added": "2026-12-06T07:15:29"
  }
 }

@@ -1,0 +1,20 @@
+[
+ {
+  "sha": "562e7a1c869fd0ca64d284c5e23b0cbcb7e666f9",
+  "file": "audio/day46/_source/562e7a1c869f.mp3",
+  "added": "2026-12-06T07:15:24",
+  "voice": "v3p1kjzUvro6S76qmYmH",
+  "model": "eleven_v4",
+  "generation_id": "s7bhxf2GpCEYxdxLZe8W",
+  "prompt": "[confident, punchy] Useful isn't the test. Almost every app is a little useful.\n\n[long pause]\n\nIn Deep Work, Cal Newport says: pick your tools like a craftsman.\n\n[long pause]\n\n[warm] Name your main goals. Keep a tool only if its benefits clearly outweigh its costs.\n"
+ },
+ {
+  "sha": "24b402384d4c6c0a3c99cddfd939c638ac941e38",
+  "file": "audio/day46/_source/24b402384d4c.mp3",
+  "added": "2026-12-06T07:15:29",
+  "voice": "1kvnzrSTos1KbmLKMLCC",
+  "model": "eleven_v4",
+  "generation_id": "eMsnXT6uXNjyMjKZ1lpM",
+  "prompt": "[defensive, whiny] But this app is useful!\n\n[long pause]\n\n[excited] So I should install them all?\n\n[long pause]\n\n[thoughtful, surprised] Hmm. Does this app beat its cost?\n\n[long pause]\n\n[defensive, whiny] But this app is useful!\n"
+ }
+]
