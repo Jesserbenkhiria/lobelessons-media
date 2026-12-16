@@ -1,0 +1,95 @@
+{
+ "day": 56,
+ "date": "2026-12-17",
+ "book": "How to Win Friends and Influence People",
+ "lesson": "Give honest appreciation",
+ "voice": 6,
+ "speed": 1.05,
+ "audio_dir": "audio/day56",
+ "gap": 0.12,
+ "short": {
+  "style": "stage",
+  "clean": true,
+  "label": "PEOPLE · APPRECIATION",
+  "cover": {"html": "POV: you only speak up when something's <r>wrong</r>.", "pose": "shock"},
+  "lines": [
+   {"id": "hook", "text": "POV: you only speak up when something's wrong."},
+   {"id": "trap", "text": "Late reply? You mention it. Great work? Silence."},
+   {"id": "book", "text": "In How to Win Friends, Dale Carnegie says give honest appreciation."},
+   {"id": "idea", "text": "Not flattery. Something true, that you actually noticed."},
+   {"id": "do", "text": "Today, name one thing someone did well, and say why."},
+   {"id": "loop", "text": "Or they'll only hear you when something's wrong."}
+  ],
+  "scenes": [
+   {"line": "hook", "mood": "bad", "lobe": {"pose": "shock"}, "props": ["😬", "💬", "⚠️"], "top": 340,
+    "els": [{"type": "headline", "size": 96, "html": "POV: you only<br>speak up when<br>something's <r>wrong</r>.", "at": "+0.05"}]},
+   {"line": "trap", "mood": "bad", "lobe": {"pose": "think"}, "props": ["⏰", "🤐", "📭"],
+    "els": [
+     {"type": "headline", "size": 96, "html": "The <r>habit</r>", "at": "+0.05"},
+     {"type": "list", "rows": [
+      {"l": "⏰ Late reply? Noted", "color": "red", "at": "reply"},
+      {"l": "⭐ Great work?", "color": "gold", "at": "Great"},
+      {"l": "🤐 Silence", "color": "red", "at": "Silence"}]}
+    ]},
+   {"line": "book", "mood": "gold", "lobe": {"pose": "idea"}, "props": ["📖", "🙌", "✨"],
+    "els": [
+     {"type": "book", "title": "How to Win Friends and Influence People", "author": "Dale Carnegie"},
+     {"type": "stamp", "text": "HONEST PRAISE", "color": "green", "size": 60, "at": "honest"}
+    ]},
+   {"line": "idea", "mood": "good", "lobe": {"pose": "explain"}, "props": ["👀", "✅", "🤝"],
+    "els": [
+     {"type": "headline", "size": 96, "html": "Not <r>flattery</r>", "at": "+0.05"},
+     {"type": "list", "rows": [
+      {"l": "✅ Something true", "color": "green", "at": "true"},
+      {"l": "👀 That you noticed", "color": "green", "at": "noticed"}]}
+    ]},
+   {"line": "do", "mood": "good", "lobe": {"pose": "approve"}, "props": ["🗣️", "🌱", "😊"],
+    "els": [
+     {"type": "headline", "size": 96, "html": "Today: name<br>one <g>good</g> thing", "at": "+0.05"},
+     {"type": "sub", "html": "And say why it mattered.", "center": true, "at": "why"}
+    ]},
+   {"line": "loop", "mood": "bad", "lobe": {"pose": "shock"}, "props": ["😬", "💬", "⚠️"], "top": 340,
+    "els": [{"type": "headline", "size": 96, "html": "Or they only<br>hear you when<br>it's <r>wrong</r>.", "at": "+0.05"}]}
+  ]
+ },
+ "carousel": {
+  "label": "PEOPLE · HOW TO WIN FRIENDS",
+  "slides": [
+   {"lobe": {"pose": "shock", "pos": "br", "size": 500}, "top": 200, "els": [
+     {"type": "headline", "size": 92, "html": "POV: you only speak up when something's <r>wrong</r>."},
+     {"type": "sub", "html": "What do people learn from that? Swipe →"}]},
+   {"lobe": {"pose": "think", "pos": "br", "size": 360}, "els": [
+     {"type": "headline", "size": 88, "html": "The quiet<br><r>habit</r>:"},
+     {"type": "list", "rows": [
+      {"l": "⏰ A mistake: you comment", "color": "red"},
+      {"l": "⭐ Good work: silence", "color": "gold"},
+      {"l": "😶 Effort goes unseen", "color": "red"}]},
+     {"type": "sub", "html": "One book offers a simple fix →"}]},
+   {"lobe": {"pose": "idea", "pos": "br", "size": 380}, "els": [
+     {"type": "pill", "text": "IDEA FROM THE BOOK", "color": "gold"},
+     {"type": "headline", "size": 88, "html": "Give <g>honest</g><br>appreciation"},
+     {"type": "sub", "html": "In How to Win Friends and Influence People, Dale Carnegie sets it apart from flattery. →"}]},
+   {"lobe": {"pose": "explain", "pos": "br", "size": 240}, "els": [
+     {"type": "pill", "text": "EXAMPLE", "color": "gold"},
+     {"type": "list", "rows": [
+      {"l": "😐 \"Good job.\"", "color": "gold"},
+      {"l": "✅ \"Your notes made the call easy.\"", "color": "green"}]},
+     {"type": "sub", "html": "Specific is easier to believe. Only say it if it's true. →"}]},
+   {"lobe": {"pose": "approve", "pos": "br", "size": 380}, "els": [
+     {"type": "pill", "text": "TRY THIS TODAY", "color": "gold"},
+     {"type": "headline", "size": 80, "html": "Ask yourself:"},
+     {"type": "quote", "size": 54, "html": "\"Who did something <g>well</g> that I never mentioned?\""}]},
+   {"lobe": {"pose": "approve", "pos": "br", "size": 500}, "top": 180, "els": [
+     {"type": "headline", "size": 92, "html": "Notice it.<br>Then <g>say</g> it."},
+     {"type": "pill", "text": "🔖 Save this", "color": "dark"},
+     {"type": "pill", "text": "💬 Who will you thank today?", "color": "muted"},
+     {"type": "sub", "html": "A lesson from a book, not professional advice."}]}
+  ]
+ },
+ "captions": {
+  "youtube_title": "POV: You Only Speak Up When Something's Wrong 🧠 #shorts",
+  "short": "POV: you only speak up when something's wrong. 🧠\n\nIn How to Win Friends and Influence People, Dale Carnegie's idea: give honest, sincere appreciation, not flattery.\n\n💬 Who will you thank today?\n🧠 Follow @lobelessons for one book lesson every day.\n\n#howtowinfriends #dalecarnegie #communication #relationships #booklessons #selfgrowth #booksummary #lobelessons",
+  "carousel": "POV: you only speak up when something's wrong. 🧠\n\nIn How to Win Friends and Influence People, Dale Carnegie's idea: give honest, sincere appreciation, not flattery. Name something true that you actually noticed.\n\nSwipe for the idea 👉\n\n💬 Who will you thank today?\n🔖 Save this for your next team chat.\n\n#howtowinfriends #dalecarnegie #communication #relationships #booklessons #selfgrowth #booksummary #lobelessons",
+  "youtube_tags": ["how to win friends", "dale carnegie", "appreciation", "communication", "book summary", "book lessons"]
+ }
+}
